@@ -1,0 +1,146 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.kisansaathi.app"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="24"
+9        android:targetSdkVersion="34" />
+10
+11    <uses-permission android:name="android.permission.INTERNET" />
+11-->C:\Users\hsrat\Desktop\sem_iv\Field Project\main_java\android_app\app\src\main\AndroidManifest.xml:6:5-67
+11-->C:\Users\hsrat\Desktop\sem_iv\Field Project\main_java\android_app\app\src\main\AndroidManifest.xml:6:22-64
+12    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+12-->C:\Users\hsrat\Desktop\sem_iv\Field Project\main_java\android_app\app\src\main\AndroidManifest.xml:7:5-79
+12-->C:\Users\hsrat\Desktop\sem_iv\Field Project\main_java\android_app\app\src\main\AndroidManifest.xml:7:22-76
+13    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+13-->C:\Users\hsrat\Desktop\sem_iv\Field Project\main_java\android_app\app\src\main\AndroidManifest.xml:8:5-79
+13-->C:\Users\hsrat\Desktop\sem_iv\Field Project\main_java\android_app\app\src\main\AndroidManifest.xml:8:22-76
+14    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+14-->C:\Users\hsrat\Desktop\sem_iv\Field Project\main_java\android_app\app\src\main\AndroidManifest.xml:9:5-81
+14-->C:\Users\hsrat\Desktop\sem_iv\Field Project\main_java\android_app\app\src\main\AndroidManifest.xml:9:22-78
+15
+16    <permission
+16-->[androidx.core:core:1.9.0] C:\Users\hsrat\.gradle\caches\transforms-3\cf89ab1ea7cc19352d4f47103c74320d\transformed\core-1.9.0\AndroidManifest.xml:22:5-24:47
+17        android:name="com.kisansaathi.app.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+17-->[androidx.core:core:1.9.0] C:\Users\hsrat\.gradle\caches\transforms-3\cf89ab1ea7cc19352d4f47103c74320d\transformed\core-1.9.0\AndroidManifest.xml:23:9-81
+18        android:protectionLevel="signature" />
+18-->[androidx.core:core:1.9.0] C:\Users\hsrat\.gradle\caches\transforms-3\cf89ab1ea7cc19352d4f47103c74320d\transformed\core-1.9.0\AndroidManifest.xml:24:9-44
+19
+20    <uses-permission android:name="com.kisansaathi.app.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+20-->[androidx.core:core:1.9.0] C:\Users\hsrat\.gradle\caches\transforms-3\cf89ab1ea7cc19352d4f47103c74320d\transformed\core-1.9.0\AndroidManifest.xml:26:5-97
+20-->[androidx.core:core:1.9.0] C:\Users\hsrat\.gradle\caches\transforms-3\cf89ab1ea7cc19352d4f47103c74320d\transformed\core-1.9.0\AndroidManifest.xml:26:22-94
+21
+22    <application
+22-->C:\Users\hsrat\Desktop\sem_iv\Field Project\main_java\android_app\app\src\main\AndroidManifest.xml:11:5-51:19
+23        android:allowBackup="false"
+23-->C:\Users\hsrat\Desktop\sem_iv\Field Project\main_java\android_app\app\src\main\AndroidManifest.xml:13:9-36
+24        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+24-->[androidx.core:core:1.9.0] C:\Users\hsrat\.gradle\caches\transforms-3\cf89ab1ea7cc19352d4f47103c74320d\transformed\core-1.9.0\AndroidManifest.xml:28:18-86
+25        android:debuggable="true"
+26        android:extractNativeLibs="false"
+27        android:icon="@mipmap/ic_launcher"
+27-->C:\Users\hsrat\Desktop\sem_iv\Field Project\main_java\android_app\app\src\main\AndroidManifest.xml:14:9-43
+28        android:label="KisanSaathi"
+28-->C:\Users\hsrat\Desktop\sem_iv\Field Project\main_java\android_app\app\src\main\AndroidManifest.xml:15:9-36
+29        android:networkSecurityConfig="@xml/network_security_config"
+29-->C:\Users\hsrat\Desktop\sem_iv\Field Project\main_java\android_app\app\src\main\AndroidManifest.xml:12:9-69
+30        android:roundIcon="@mipmap/ic_launcher_round"
+30-->C:\Users\hsrat\Desktop\sem_iv\Field Project\main_java\android_app\app\src\main\AndroidManifest.xml:16:9-54
+31        android:supportsRtl="true"
+31-->C:\Users\hsrat\Desktop\sem_iv\Field Project\main_java\android_app\app\src\main\AndroidManifest.xml:17:9-35
+32        android:testOnly="true"
+33        android:theme="@style/Theme.MaterialComponents.Light.NoActionBar" >
+33-->C:\Users\hsrat\Desktop\sem_iv\Field Project\main_java\android_app\app\src\main\AndroidManifest.xml:18:9-74
+34        <activity
+34-->C:\Users\hsrat\Desktop\sem_iv\Field Project\main_java\android_app\app\src\main\AndroidManifest.xml:21:9-29:20
+35            android:name="com.kisansaathi.app.ui.onboarding.LanguageActivity"
+35-->C:\Users\hsrat\Desktop\sem_iv\Field Project\main_java\android_app\app\src\main\AndroidManifest.xml:22:13-59
+36            android:exported="true"
+36-->C:\Users\hsrat\Desktop\sem_iv\Field Project\main_java\android_app\app\src\main\AndroidManifest.xml:23:13-36
+37            android:screenOrientation="portrait" >
+37-->C:\Users\hsrat\Desktop\sem_iv\Field Project\main_java\android_app\app\src\main\AndroidManifest.xml:24:13-49
+38            <intent-filter>
+38-->C:\Users\hsrat\Desktop\sem_iv\Field Project\main_java\android_app\app\src\main\AndroidManifest.xml:25:13-28:29
+39                <action android:name="android.intent.action.MAIN" />
+39-->C:\Users\hsrat\Desktop\sem_iv\Field Project\main_java\android_app\app\src\main\AndroidManifest.xml:26:17-69
+39-->C:\Users\hsrat\Desktop\sem_iv\Field Project\main_java\android_app\app\src\main\AndroidManifest.xml:26:25-66
+40
+41                <category android:name="android.intent.category.LAUNCHER" />
+41-->C:\Users\hsrat\Desktop\sem_iv\Field Project\main_java\android_app\app\src\main\AndroidManifest.xml:27:17-77
+41-->C:\Users\hsrat\Desktop\sem_iv\Field Project\main_java\android_app\app\src\main\AndroidManifest.xml:27:27-74
+42            </intent-filter>
+43        </activity>
+44        <activity
+44-->C:\Users\hsrat\Desktop\sem_iv\Field Project\main_java\android_app\app\src\main\AndroidManifest.xml:31:9-34:52
+45            android:name="com.kisansaathi.app.ui.onboarding.LocationActivity"
+45-->C:\Users\hsrat\Desktop\sem_iv\Field Project\main_java\android_app\app\src\main\AndroidManifest.xml:32:13-59
+46            android:exported="false"
+46-->C:\Users\hsrat\Desktop\sem_iv\Field Project\main_java\android_app\app\src\main\AndroidManifest.xml:33:13-37
+47            android:screenOrientation="portrait" />
+47-->C:\Users\hsrat\Desktop\sem_iv\Field Project\main_java\android_app\app\src\main\AndroidManifest.xml:34:13-49
+48        <activity
+48-->C:\Users\hsrat\Desktop\sem_iv\Field Project\main_java\android_app\app\src\main\AndroidManifest.xml:36:9-39:52
+49            android:name="com.kisansaathi.app.ui.auth.LoginActivity"
+49-->C:\Users\hsrat\Desktop\sem_iv\Field Project\main_java\android_app\app\src\main\AndroidManifest.xml:37:13-50
+50            android:exported="false"
+50-->C:\Users\hsrat\Desktop\sem_iv\Field Project\main_java\android_app\app\src\main\AndroidManifest.xml:38:13-37
+51            android:screenOrientation="portrait" />
+51-->C:\Users\hsrat\Desktop\sem_iv\Field Project\main_java\android_app\app\src\main\AndroidManifest.xml:39:13-49
+52        <activity
+52-->C:\Users\hsrat\Desktop\sem_iv\Field Project\main_java\android_app\app\src\main\AndroidManifest.xml:41:9-44:52
+53            android:name="com.kisansaathi.app.ui.auth.RegisterActivity"
+53-->C:\Users\hsrat\Desktop\sem_iv\Field Project\main_java\android_app\app\src\main\AndroidManifest.xml:42:13-53
+54            android:exported="false"
+54-->C:\Users\hsrat\Desktop\sem_iv\Field Project\main_java\android_app\app\src\main\AndroidManifest.xml:43:13-37
+55            android:screenOrientation="portrait" />
+55-->C:\Users\hsrat\Desktop\sem_iv\Field Project\main_java\android_app\app\src\main\AndroidManifest.xml:44:13-49
+56        <activity
+56-->C:\Users\hsrat\Desktop\sem_iv\Field Project\main_java\android_app\app\src\main\AndroidManifest.xml:46:9-49:52
+57            android:name="com.kisansaathi.app.MainActivity"
+57-->C:\Users\hsrat\Desktop\sem_iv\Field Project\main_java\android_app\app\src\main\AndroidManifest.xml:47:13-41
+58            android:exported="false"
+58-->C:\Users\hsrat\Desktop\sem_iv\Field Project\main_java\android_app\app\src\main\AndroidManifest.xml:48:13-37
+59            android:screenOrientation="portrait" />
+59-->C:\Users\hsrat\Desktop\sem_iv\Field Project\main_java\android_app\app\src\main\AndroidManifest.xml:49:13-49
+60        <activity
+60-->[com.google.android.gms:play-services-base:18.1.0] C:\Users\hsrat\.gradle\caches\transforms-3\e9c6803ec0500b9319ab6f6c993af938\transformed\jetified-play-services-base-18.1.0\AndroidManifest.xml:20:9-22:45
+61            android:name="com.google.android.gms.common.api.GoogleApiActivity"
+61-->[com.google.android.gms:play-services-base:18.1.0] C:\Users\hsrat\.gradle\caches\transforms-3\e9c6803ec0500b9319ab6f6c993af938\transformed\jetified-play-services-base-18.1.0\AndroidManifest.xml:20:19-85
+62            android:exported="false"
+62-->[com.google.android.gms:play-services-base:18.1.0] C:\Users\hsrat\.gradle\caches\transforms-3\e9c6803ec0500b9319ab6f6c993af938\transformed\jetified-play-services-base-18.1.0\AndroidManifest.xml:22:19-43
+63            android:theme="@android:style/Theme.Translucent.NoTitleBar" />
+63-->[com.google.android.gms:play-services-base:18.1.0] C:\Users\hsrat\.gradle\caches\transforms-3\e9c6803ec0500b9319ab6f6c993af938\transformed\jetified-play-services-base-18.1.0\AndroidManifest.xml:21:19-78
+64
+65        <meta-data
+65-->[com.google.android.gms:play-services-basement:18.1.0] C:\Users\hsrat\.gradle\caches\transforms-3\db756b420a0e1b6f1338263e4d555532\transformed\jetified-play-services-basement-18.1.0\AndroidManifest.xml:21:9-23:69
+66            android:name="com.google.android.gms.version"
+66-->[com.google.android.gms:play-services-basement:18.1.0] C:\Users\hsrat\.gradle\caches\transforms-3\db756b420a0e1b6f1338263e4d555532\transformed\jetified-play-services-basement-18.1.0\AndroidManifest.xml:22:13-58
+67            android:value="@integer/google_play_services_version" />
+67-->[com.google.android.gms:play-services-basement:18.1.0] C:\Users\hsrat\.gradle\caches\transforms-3\db756b420a0e1b6f1338263e4d555532\transformed\jetified-play-services-basement-18.1.0\AndroidManifest.xml:23:13-66
+68
+69        <provider
+69-->[androidx.emoji2:emoji2:1.2.0] C:\Users\hsrat\.gradle\caches\transforms-3\acd7b7be712c1ada299bcfc81b726076\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:24:9-32:20
+70            android:name="androidx.startup.InitializationProvider"
+70-->[androidx.emoji2:emoji2:1.2.0] C:\Users\hsrat\.gradle\caches\transforms-3\acd7b7be712c1ada299bcfc81b726076\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:25:13-67
+71            android:authorities="com.kisansaathi.app.androidx-startup"
+71-->[androidx.emoji2:emoji2:1.2.0] C:\Users\hsrat\.gradle\caches\transforms-3\acd7b7be712c1ada299bcfc81b726076\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:26:13-68
+72            android:exported="false" >
+72-->[androidx.emoji2:emoji2:1.2.0] C:\Users\hsrat\.gradle\caches\transforms-3\acd7b7be712c1ada299bcfc81b726076\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:27:13-37
+73            <meta-data
+73-->[androidx.emoji2:emoji2:1.2.0] C:\Users\hsrat\.gradle\caches\transforms-3\acd7b7be712c1ada299bcfc81b726076\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:29:13-31:52
+74                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+74-->[androidx.emoji2:emoji2:1.2.0] C:\Users\hsrat\.gradle\caches\transforms-3\acd7b7be712c1ada299bcfc81b726076\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:30:17-75
+75                android:value="androidx.startup" />
+75-->[androidx.emoji2:emoji2:1.2.0] C:\Users\hsrat\.gradle\caches\transforms-3\acd7b7be712c1ada299bcfc81b726076\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:31:17-49
+76            <meta-data
+76-->[androidx.lifecycle:lifecycle-process:2.4.1] C:\Users\hsrat\.gradle\caches\transforms-3\2f569bc5cc97ee66011fd77f4e8c57ec\transformed\jetified-lifecycle-process-2.4.1\AndroidManifest.xml:31:13-33:52
+77                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+77-->[androidx.lifecycle:lifecycle-process:2.4.1] C:\Users\hsrat\.gradle\caches\transforms-3\2f569bc5cc97ee66011fd77f4e8c57ec\transformed\jetified-lifecycle-process-2.4.1\AndroidManifest.xml:32:17-78
+78                android:value="androidx.startup" />
+78-->[androidx.lifecycle:lifecycle-process:2.4.1] C:\Users\hsrat\.gradle\caches\transforms-3\2f569bc5cc97ee66011fd77f4e8c57ec\transformed\jetified-lifecycle-process-2.4.1\AndroidManifest.xml:33:17-49
+79        </provider>
+80    </application>
+81
+82</manifest>

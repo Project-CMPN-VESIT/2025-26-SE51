@@ -1,0 +1,132 @@
+<resources>
+    <string name="app_name">किसानसाथी</string>
+    <string name="tagline">ग्रामीण कृषि को सशक्त बनाना</string>
+    <string name="select_language">अपनी भाषा चुनें</string>
+    <string name="btn_continue">आगे बढ़ें</string>
+    <string name="network_error">नेटवर्क त्रुटि। सर्वर की जाँच करें!</string>
+
+    <string name="login_title">वापसी पर स्वागत है</string>
+    <string name="login_subtitle">मौसम और बाजार भाव देखने के लिए साइन इन करें।</string>
+    <string name="register_title">खाता बनाएं</string>
+    <string name="register_subtitle">व्यक्तिगत जानकारी के लिए अपनी फार्म प्रोफ़ाइल सेट करें।</string>
+    <string name="mobile_hint">मोबाइल नंबर</string>
+    <string name="pin_hint">4-अंकीय पिन</string>
+    <string name="name_hint">पूरा नाम</string>
+    <string name="btn_login">लॉग इन करें →</string>
+    <string name="btn_guest_login">अतिथि के रूप में जारी रखें</string>
+    <string name="btn_register">पंजीकरण करें →</string>
+    <string name="register_link">खाता नहीं है? रजिस्टर करें</string>
+    <string name="login_link">पहले से खाता है? लॉग इन करें</string>
+    <string name="signing_in">लॉग इन हो रहा है&#8230;</string>
+    <string name="registering">पंजीकरण हो रहा है&#8230;</string>
+    <string name="login_success">लॉगिन सफल!</string>
+    <string name="login_failed">अमान्य मोबाइल या पिन</string>
+    <string name="register_success">पंजीकरण सफल!</string>
+    <string name="check_fields">कृपया सभी फ़ील्ड जांचें</string>
+    <string name="country_code">+91 </string>
+
+    <string name="location_title">📍 अपना फार्म सेट करें</string>
+    <string name="location_subtitle">अपने खेत का स्थान चुनें।</string>
+    <string name="detect_location">📍 मेरी लोकेशन पता करें</string>
+    <string name="fetching_gps">GPS प्राप्त किया जा रहा है&#8230;</string>
+    <string name="location_set">लोकेशन सेट हो गई!</string>
+    <string name="gps_error">सुनिश्चित करें कि आपका GPS चालू है</string>
+
+    <string name="welcome_user">स्वागत है, %1$s 👨‍🌾</string>
+    <string name="humidity_label">नमी</string>
+    <string name="wind_label">हवा</string>
+    <string name="rain_label">बारिश</string>
+    <string name="quick_actions">त्वरित क्रियाएं</string>
+    <string name="btn_market">बाजार भाव</string>
+    <string name="btn_weather">विस्तृत मौसम</string>
+    <string name="tip_of_the_day">आज की सलाह: सिंचाई से पहले मिट्टी की नमी जांचें।</string>
+    <string name="frost_warning">⚠️ पाले की चेतावनी: संवेदनशील फसलों को ढकें!</string>
+    <string name="rain_alert">☔ भारी बारिश: अपनी कटी हुई फसल को सुरक्षित करें।</string>
+
+    <string name="my_profile">मेरी प्रोफ़ाइल</string>
+    <string name="personal_details">👤 व्यक्तिगत विवरण</string>
+    <string name="change_language">🌐 भाषा बदलें</string>
+    <string name="change_location">📍 स्थान बदलें</string>
+    <string name="logout">लॉग आउट</string>
+
+    <string name="mandi_prices_title">📈 बाजार भाव</string>
+    <string name="find_best_prices">सबसे अच्छे भाव खोजें</string>
+    <string name="best_price_label">⭐ आपके पास सबसे अच्छा भाव</string>
+    <string name="other_mandis_label">200 किमी के दायरे में अन्य मंडियां:</string>
+    <string name="per_quintal">प्रति क्विंटल</string>
+    <string name="dist_km">%1$s किमी</string>
+    <string name="live_tag">लाइव</string>
+
+    <string name="no_records_found">कोई रिकॉर्ड नहीं मिला</string>
+    <string name="error_fetch_prices">%1$s के लिए कोई डेटा नहीं मिला</string>
+    <string name="btn_retry">पुनः प्रयास करें</string>
+    <string name="fetching_live_prices">%1$s के लाइव भाव खोजे जा रहे हैं&#8230;</string>
+
+    <string name="weather_search_cd">स्थान खोजें</string>
+    <string name="weather_my_location_cd">मेरा स्थान</string>
+    <string name="hourly_forecast_title">प्रति घंटा मौसम (जल्द आ रहा है)</string>
+    <string name="detail_humidity">💧 नमी</string>
+    <string name="detail_wind">💨 हवा</string>
+    <string name="detail_rain">☔ बारिश</string>
+    <string name="detail_uv">☀️ यूवी इंडेक्स</string>
+    <string name="uv_moderate">मध्यम</string>
+    <string name="farming_insight_title">🌱 कृषि सलाह</string>
+
+    <string name="lang_english">अंग्रेजी - ENGLISH</string>
+    <string name="lang_marathi">मराठी - MARATHI</string>
+    <string name="lang_hindi">हिंदी - HINDI</string>
+    <string name="home">होम</string>
+    <string name="profile">प्रोफ़ाइल</string>
+    <string name="kisansaathi_dashboard">किसानसाथी डैशबोर्ड</string>
+    <string name="live_weather_amp_advisory"><![CDATA[⛅ लाइव मौसम और सलाह]]></string>
+    <string name="live_mandi_prices">📈 लाइव मंडी भाव</string>
+    <string name="mandi_prices">📈 मंडी भाव</string>
+    <string name="cotton">कपास</string>
+    <string name="find_best_price">सर्वश्रेष्ठ भाव खोजें</string>
+    <string name="no_records_find">कोई रिकॉर्ड नहीं मिला</string>
+    <string name="retry">पुनः प्रयास करें</string>
+    <string name="log_out">लॉग आउट</string>
+    <string name="humidity">💧 नमी</string>
+    <string name="wind">💨 हवा</string>
+    <string name="precipitation">☔ वर्षा</string>
+    <string name="uv_index">☀️ यूवी इंडेक्स</string>
+    <string name="farming_insight">🌱 कृषि अंतर्दृष्टि</string>
+    <string name="_12_pm">दोपहर 12 बजे</string>
+    <string name="perquintal">प्रति क्विंटल</string>
+
+    <string name="label_or_select_manually">— या मैन्युअल रूप से चुनें —</string>
+    <string name="hint_select_city">शहर चुनें (महाराष्ट्र)</string>
+
+    <string name="mandi_name_placeholder">मंडी का नाम</string>
+    <string name="price_placeholder">₹ 0000</string>
+    <string name="distance_status_placeholder">📍 0 किमी • स्थिति</string>
+
+    <!-- Missing strings added below -->
+    <string name="guest_farmer">अतिथि किसान</string>
+    <string name="default_city">नागपुर</string>
+    <string name="error_code_format">त्रुटि: %1$s</string>
+    <string name="temp_celsius_format">%1$.1f°C</string>
+    <string name="unknown">अज्ञात</string>
+    <string name="humidity_format">%1$d%%</string>
+    <string name="wind_format">%1$.1f किमी/घंटा</string>
+    <string name="rain_format">%1$.1f मिमी</string>
+    <string name="error_weather_load">मौसम डेटा लोड करने में विफल</string>
+    <string name="soyabean">सोयाबीन</string>
+    <string name="tur">तुअर (अरहर)</string>
+    <string name="chana">चना (ग्राम)</string>
+    <string name="wheat">गेहूं</string>
+    <string name="price_currency_format">₹ %1$s</string>
+    <string name="mandi_distance_time_format">📍 %1$s किमी • %2$s</string>
+    <string name="temp_placeholder">--°C</string>
+    <string name="weather_high_low">अधिकतम: %1$s न्यूनतम: %2$s</string>
+    <string name="wind_unit">किमी/घंटा</string>
+    <string name="rain_unit">मिमी</string>
+    <string name="data_unavailable">डेटा अनुपलब्ध</string>
+    <string name="weather_unavailable">मौसम विवरण अनुपलब्ध</string>
+    <string name="advice_rain">आज बारिश हो सकती है। फसलों को खुले में सुखाने से बचें।</string>
+    <string name="advice_heat">उच्च तापमान की संभावना। उचित सिंचाई सुनिश्चित करें।</string>
+    <string name="advice_wind">तेज हवाओं की संभावना। हल्की संरचनाओं को सुरक्षित करें।</string>
+    <string name="advice_default">सामान्य कृषि रखरखाव के लिए उत्तम दिन।</string>
+    <string name="location_detected">स्थान: %1$s</string>
+    <string name="location_format">%1$s, %2$s</string>
+</resources>

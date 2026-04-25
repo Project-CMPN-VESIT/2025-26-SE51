@@ -1,0 +1,234 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:ns1="urn:oasis:names:tc:xliff:document:1.2" xmlns:ns2="http://schemas.android.com/tools">
+    <plurals name="mtrl_badge_content_description">
+    <item quantity="one">%d नवीन सूचना</item>
+    <item quantity="other">%d नवीन सूचना</item>
+  </plurals>
+    <string name="_12_pm">दुपारी १२</string>
+    <string msgid="5976598919945601918" name="abc_action_bar_home_description">"घराकडे नेव्हिगेट करा"</string>
+    <string msgid="8388173803310557296" name="abc_action_bar_up_description">"वर नेव्‍हिगेट करा"</string>
+    <string msgid="3937310113216875497" name="abc_action_menu_overflow_description">"आणखी पर्याय"</string>
+    <string msgid="4692188335987374352" name="abc_action_mode_done">"पूर्ण झाले"</string>
+    <string msgid="1189761859438369441" name="abc_activity_chooser_view_see_all">"सर्व पहा"</string>
+    <string msgid="2165779757652331008" name="abc_activitychooserview_choose_application">"अ‍ॅप निवडा"</string>
+    <string msgid="4215997306490295099" name="abc_capital_off">"बंद"</string>
+    <string msgid="884982626291842264" name="abc_capital_on">"सुरू"</string>
+    <string msgid="8833365367933412986" name="abc_menu_alt_shortcut_label">"Alt+"</string>
+    <string msgid="2223301931652355242" name="abc_menu_ctrl_shortcut_label">"Ctrl+"</string>
+    <string msgid="838001238306846836" name="abc_menu_delete_shortcut_label">"हटवा"</string>
+    <string msgid="7986526966204849475" name="abc_menu_enter_shortcut_label">"एंटर करा"</string>
+    <string msgid="375214403600139847" name="abc_menu_function_shortcut_label">"Function+"</string>
+    <string msgid="4192209724446364286" name="abc_menu_meta_shortcut_label">"Meta+"</string>
+    <string msgid="4741552369836443843" name="abc_menu_shift_shortcut_label">"Shift+"</string>
+    <string msgid="5473865519181928982" name="abc_menu_space_shortcut_label">"space"</string>
+    <string msgid="6180552449598693998" name="abc_menu_sym_shortcut_label">"Sym+"</string>
+    <string msgid="5520303668377388990" name="abc_prepend_shortcut_label">"मेनू+"</string>
+    <string msgid="7208076849092622260" name="abc_search_hint">"शोधा…"</string>
+    <string msgid="3741173234950517107" name="abc_searchview_description_clear">"क्‍वेरी साफ करा"</string>
+    <string msgid="693312494995508443" name="abc_searchview_description_query">"शोध क्वेरी"</string>
+    <string msgid="3417662926640357176" name="abc_searchview_description_search">"शोधा"</string>
+    <string msgid="1486535517437947103" name="abc_searchview_description_submit">"क्वेरी सबमिट करा"</string>
+    <string msgid="2293578557972875415" name="abc_searchview_description_voice">"व्हॉइस शोध"</string>
+    <string msgid="8875138169939072951" name="abc_shareactionprovider_share_with">"यांच्यासोबत शेअर करा"</string>
+    <string msgid="9055268688411532828" name="abc_shareactionprovider_share_with_application">"<ns1:g id="APPLICATION_NAME">%s</ns1:g> सह शेअर करा"</string>
+    <string msgid="1656852541809559762" name="abc_toolbar_collapse_description">"कोलॅप्स करा"</string>
+    <string name="advice_default">शेतीतील सामान्य कामांसाठी उत्तम दिवस.</string>
+    <string name="advice_heat">उच्च तापमानाची शक्यता. योग्य सिंचनाची खात्री करा.</string>
+    <string name="advice_rain">आज पाऊस पडण्याची शक्यता आहे. पीक उघड्यावर वाळवणे टाळा.</string>
+    <string name="advice_wind">सोसाट्याचा वारा सुटण्याची शक्यता. हलक्या संरचना सुरक्षित करा.</string>
+    <string name="app_name">किसानसाथी</string>
+    <string name="best_price_label">⭐ तुमच्या जवळील सर्वोत्तम दर</string>
+    <string name="bottomsheet_action_collapse">तळाशी असलेली शीट कोलॅप्स करा</string>
+    <string name="bottomsheet_action_expand">तळाशी असलेल्या शीटचा विस्तार करा</string>
+    <string name="bottomsheet_action_expand_halfway">पूर्णपणे विस्तृत करा</string>
+    <string name="bottomsheet_drag_handle_clicked">ड्रॅग हॅंडलवर दोनदा टॅप केले आहे</string>
+    <string name="bottomsheet_drag_handle_content_description">ड्रॅग हॅंडल</string>
+    <string name="btn_continue">पुढे जा</string>
+    <string name="btn_guest_login">अतिथी म्हणून पुढे जा</string>
+    <string name="btn_login">लॉग इन करा →</string>
+    <string name="btn_market">बाजार भाव</string>
+    <string name="btn_register">नोंदणी करा →</string>
+    <string name="btn_retry">पुन्हा प्रयत्न करा</string>
+    <string name="btn_weather">सविस्तर हवामान</string>
+    <string name="chana">हरभरा</string>
+    <string name="change_language">🌐 भाषा बदला</string>
+    <string name="change_location">📍 स्थान बदला</string>
+    <string name="character_counter_content_description">%2$d पैकी %1$d वर्ण एंटर केले आहे</string>
+    <string name="character_counter_overflowed_content_description">%2$d पैकी %1$d वर्णमर्यादा ओलांडली आहे</string>
+    <string name="check_fields">कृपया सर्व माहिती तपासा</string>
+    <string name="clear_text_end_icon_content_description">मजकूर साफ करा</string>
+    <string msgid="2523291102206661146" name="common_google_play_services_enable_button">सुरू करा</string>
+    <string msgid="227660514972886228" name="common_google_play_services_enable_text">तुम्ही Google Play सेवा सक्षम केल्याशिवाय %1$s हा अ‍ॅप कार्य करणार नाही.</string>
+    <string msgid="5122002158466380389" name="common_google_play_services_enable_title">Google Play सेवा सुरू करा</string>
+    <string msgid="7153882981874058840" name="common_google_play_services_install_button">स्‍थापित करा</string>
+    <string name="common_google_play_services_install_text">Google Play सेवा आपल्या डिव्हाइसवर उपलब्ध नाही, त्याशिवाय %1$s चालणार नाही.</string>
+    <string msgid="7215213145546190223" name="common_google_play_services_install_title">Google Play सेवा मिळवा</string>
+    <string name="common_google_play_services_notification_channel_name">Google Play सेवा उपलब्धता</string>
+    <string name="common_google_play_services_notification_ticker">Google Play सेवा एरर</string>
+    <string name="common_google_play_services_unknown_issue">%1$s ला Google Play सेवांमध्ये समस्या येत आहे. कृपया पुन्हा प्रयत्न करा.</string>
+    <string name="common_google_play_services_unsupported_text">तुमचे डिव्हाइस सपोर्ट करत नसलेल्या, Google Play सेवांशिवाय %1$s चालणार नाही.</string>
+    <string msgid="6556509956452265614" name="common_google_play_services_update_button">अपडेट करा</string>
+    <string msgid="9053896323427875356" name="common_google_play_services_update_text">तुम्ही Google Play सेवा अपडेट करेपर्यंत %1$s चालणार नाही.</string>
+    <string msgid="6006316683626838685" name="common_google_play_services_update_title">Google Play सेवा अपडेट करा</string>
+    <string name="common_google_play_services_updating_text">सध्‍या अपडेट होत असलेल्‍या, Google Play सेवांशिवाय %1$s चालणार नाही.</string>
+    <string name="common_google_play_services_wear_update_text">Google Play सेवांच्या नवीन आवृत्तीची आवश्यकता आहे. हे स्वत:ला लवकरच अपडेट करेल.</string>
+    <string name="common_open_on_phone">फोनवर उघडा</string>
+    <string name="common_signin_button_text">साइन इन करा</string>
+    <string name="common_signin_button_text_long">Google सह साइन इन करा</string>
+    <string name="cotton">कापूस</string>
+    <string name="country_code">+91 </string>
+    <string name="data_unavailable">माहिती उपलब्ध नाही</string>
+    <string name="default_city">नागपूर</string>
+    <string name="detail_humidity">💧 आर्द्रता</string>
+    <string name="detail_rain">☔ पाऊस</string>
+    <string name="detail_uv">☀️ अतिनील निर्देशांक</string>
+    <string name="detail_wind">💨 वारा</string>
+    <string name="detect_location">📍 माझे स्थान शोधा</string>
+    <string name="dist_km">%1$s किमी</string>
+    <string name="distance_status_placeholder">📍 0 किमी • स्थिती</string>
+    <string name="error_code_format">त्रुटी: %1$s</string>
+    <string name="error_fetch_prices">%1$s साठी कोणताही डेटा आढळला नाही</string>
+    <string name="error_icon_content_description">एरर</string>
+    <string name="error_weather_load">हवामान माहिती मिळवण्यात अपयश आले</string>
+    <string name="exposed_dropdown_menu_content_description">ड्रॉपडाउन मेनू दाखवा</string>
+    <string name="farming_insight">🌱 कृषी अंतर्दृष्टी</string>
+    <string name="farming_insight_title">🌱 शेतीविषयक सल्ला</string>
+    <string name="fetching_gps">GPS शोधत आहे…</string>
+    <string name="fetching_live_prices">%1$s चे लाईव्ह भाव शोधत आहे…</string>
+    <string name="find_best_price">सर्वोत्तम भाव शोधा</string>
+    <string name="find_best_prices">उत्तम भाव शोधा</string>
+    <string name="frost_warning">⚠️ धोक्याचा इशारा: संवेदनशील पिकांना आज रात्री झाकून ठेवा!</string>
+    <string name="gps_error">तुमचा GPS चालू असल्याची खात्री करा</string>
+    <string name="guest_farmer">अतिथी शेतकरी</string>
+    <string name="hint_select_city">शहर निवडा (महाराष्ट्र)</string>
+    <string name="home">होम</string>
+    <string name="hourly_forecast_title">तासानुसार हवामान (लवकरच येत आहे)</string>
+    <string name="humidity">💧 आर्द्रता</string>
+    <string name="humidity_format">%1$d%%</string>
+    <string name="humidity_label">आर्द्रता</string>
+    <string name="icon_content_description">डायलॉग आयकन</string>
+    <string name="item_view_role_description">टॅब</string>
+    <string name="kisansaathi_dashboard">किसानसाथी डॅशबोर्ड</string>
+    <string name="label_or_select_manually">— किंवा स्वतः निवडा —</string>
+    <string name="lang_english">इंग्रजी - ENGLISH</string>
+    <string name="lang_hindi">हिंदी - HINDI</string>
+    <string name="lang_marathi">मराठी - MARATHI</string>
+    <string name="live_mandi_prices">📈 लाईव्ह मंडी भाव</string>
+    <string name="live_tag">लाईव्ह</string>
+    <string name="live_weather_amp_advisory"><![CDATA[⛅ लाईव्ह हवामान आणि सल्ला]]></string>
+    <string name="location_detected">स्थान: %1$s</string>
+    <string name="location_format">%1$s, %2$s</string>
+    <string name="location_set">स्थान सेट केले!</string>
+    <string name="location_subtitle">तुमच्या शेतीचे स्थान निवडा.</string>
+    <string name="location_title">📍 तुमची शेती सेट करा</string>
+    <string name="log_out">लॉग आउट</string>
+    <string name="login_failed">अवैध मोबाईल किंवा पिन</string>
+    <string name="login_link">आधीच खाते आहे? लॉग इन करा</string>
+    <string name="login_subtitle">हवामान आणि बाजाराचे भाव पाहण्यासाठी साइन इन करा.</string>
+    <string name="login_success">लॉगिन यशस्वी!</string>
+    <string name="login_title">पुन्हा स्वागत आहे</string>
+    <string name="logout">लॉग आउट</string>
+    <string name="mandi_distance_time_format">📍 %1$s किमी • %2$s</string>
+    <string name="mandi_name_placeholder">मंडीचे नाव</string>
+    <string name="mandi_prices">📈 मंडी भाव</string>
+    <string name="mandi_prices_title">📈 बाजार भाव</string>
+    <string name="material_clock_toggle_content_description">AM किंवा PM निवडा</string>
+    <string name="material_hour_24h_suffix">%1$s तास</string>
+    <string name="material_hour_selection">वेळ निवडा</string>
+    <string name="material_hour_suffix">%1$s वाजता</string>
+    <string name="material_minute_selection">मिनिटे निवडा</string>
+    <string name="material_minute_suffix">%1$s मिनिटे</string>
+    <string name="material_timepicker_am">AM</string>
+    <string name="material_timepicker_clock_mode_description">वेळेच्या इनपुटसाठी घड्याळ मोडवर स्विच करा.</string>
+    <string name="material_timepicker_hour">तास</string>
+    <string name="material_timepicker_minute">मिनिट</string>
+    <string name="material_timepicker_pm">PM</string>
+    <string name="material_timepicker_select_time">वेळ निवडा</string>
+    <string name="material_timepicker_text_input_mode_description">वेळ इनपुटसाठी मजकूर इनपुट मोडवर स्विच करा.</string>
+    <string name="mobile_hint">मोबाईल नंबर</string>
+    <string name="mtrl_badge_numberless_content_description">नवीन सूचना</string>
+    <string name="mtrl_chip_close_icon_content_description">काढून टाका %1$s</string>
+    <string name="mtrl_exceed_max_badge_number_content_description" ns2:ignore="PluralsCandidate">%1$d पेक्षा अधिक नवीन सूचना</string>
+    <string name="mtrl_picker_a11y_next_month">पुढील महिन्यावर बदला</string>
+    <string name="mtrl_picker_a11y_prev_month">मागील महिन्यावर बदला</string>
+    <string name="mtrl_picker_announce_current_selection">सध्याची निवड: %1$s</string>
+    <string name="mtrl_picker_cancel">रद्द करा</string>
+    <string name="mtrl_picker_confirm">ओके</string>
+    <string name="mtrl_picker_date_header_selected">%1$s</string>
+    <string name="mtrl_picker_date_header_title">तारीख निवडा</string>
+    <string name="mtrl_picker_date_header_unselected">निवडलेली तारीख</string>
+    <string name="mtrl_picker_day_of_week_column_header">दिवसांचा स्तंभ: %1$s</string>
+    <string name="mtrl_picker_invalid_format">चुकीचा फॉरमॅट.</string>
+    <string name="mtrl_picker_invalid_format_example">उदाहरण: %1$s</string>
+    <string name="mtrl_picker_invalid_format_use">%1$s: वापरा</string>
+    <string name="mtrl_picker_invalid_range">चुकीची श्रेणी.</string>
+    <string name="mtrl_picker_navigate_to_year_description">%1$s वर्षावर नेव्हिगेट करा</string>
+    <string name="mtrl_picker_out_of_range">रेंजच्या बाहेर: %1$s</string>
+    <string name="mtrl_picker_range_header_only_end_selected">सुरू होण्याची तारीख – %1$s</string>
+    <string name="mtrl_picker_range_header_only_start_selected">%1$s – संपण्याची तारीख</string>
+    <string name="mtrl_picker_range_header_selected">%1$s – %2$s</string>
+    <string name="mtrl_picker_range_header_title">रेंज निवडा</string>
+    <string name="mtrl_picker_range_header_unselected">सुरू होण्याची तारीख – संपण्याची तारीख</string>
+    <string name="mtrl_picker_save">सेव्ह करा</string>
+    <string name="mtrl_picker_text_input_date_hint">तारीख</string>
+    <string name="mtrl_picker_text_input_date_range_end_hint">संपण्याची तारीख</string>
+    <string name="mtrl_picker_text_input_date_range_start_hint">सुरू होण्याची तारीख</string>
+    <string name="mtrl_picker_text_input_day_abbr">दि</string>
+    <string name="mtrl_picker_text_input_month_abbr">म</string>
+    <string name="mtrl_picker_text_input_year_abbr">व</string>
+    <string name="mtrl_picker_toggle_to_calendar_input_mode">कॅलेंडर इनपुट मोडवर स्विच करा</string>
+    <string name="mtrl_picker_toggle_to_day_selection">दिवस निवडण्यासाठी स्विच करा वर टॅप करा</string>
+    <string name="mtrl_picker_toggle_to_text_input_mode">मजकूर इनपुट मोडवर स्विच करा</string>
+    <string name="mtrl_picker_toggle_to_year_selection">वर्ष निवडण्यासाठी स्विच करा वर टॅप करा</string>
+    <string name="mtrl_timepicker_cancel">रद्द करा</string>
+    <string name="mtrl_timepicker_confirm">ओके</string>
+    <string name="my_profile">माझी प्रोफाईल</string>
+    <string name="name_hint">पूर्ण नाव</string>
+    <string name="network_error">नेटवर्क एरर. सर्व्हर तपासा!</string>
+    <string name="no_records_find">कोणतीही नोंद आढळली नाही</string>
+    <string name="no_records_found">कोणतीही नोंद आढळली नाही</string>
+    <string name="other_mandis_label">200 किमी परिसरातील इतर बाजार समित्या:</string>
+    <string name="password_toggle_content_description">पासवर्ड दाखवा</string>
+    <string name="per_quintal">प्रति क्विंटल</string>
+    <string name="perquintal">प्रति क्विंटल</string>
+    <string name="personal_details">👤 वैयक्तिक तपशील</string>
+    <string name="pin_hint">4-अंकी पिन</string>
+    <string name="precipitation">☔ पर्जन्यमान</string>
+    <string name="price_currency_format">₹ %1$s</string>
+    <string name="price_placeholder">₹ 0000</string>
+    <string name="profile">प्रोफाईल</string>
+    <string name="quick_actions">महत्त्वाच्या क्रिया</string>
+    <string name="rain_alert">☔ मुसळधार पाऊस: तुमचे पीक सुरक्षित करा.</string>
+    <string name="rain_format">%1$.1f मिमी</string>
+    <string name="rain_label">पाऊस</string>
+    <string name="rain_unit">मिमी</string>
+    <string name="register_link">खाते नाही? नोंदणी करा</string>
+    <string name="register_subtitle">तुमची शेती प्रोफाईल सेट करा.</string>
+    <string name="register_success">नोंदणी यशस्वी!</string>
+    <string name="register_title">खाते तयार करा</string>
+    <string name="registering">नोंदणी करत आहे…</string>
+    <string name="retry">पुन्हा प्रयत्न करा</string>
+    <string msgid="6264217191555673260" name="search_menu_title">"शोध"</string>
+    <string name="select_language">तुमची भाषा निवडा</string>
+    <string name="signing_in">लॉग इन करत आहे…</string>
+    <string name="soyabean">सोयाबीन</string>
+    <string msgid="6277540029070332960" name="status_bar_notification_info_overflow">"९९९+"</string>
+    <string name="tagline">ग्रामीण शेतीचे सक्षमीकरण</string>
+    <string name="temp_celsius_format">%1$.1f°C</string>
+    <string name="temp_placeholder">--°C</string>
+    <string name="tip_of_the_day">आजचा सल्ला: पाणी देण्यापूर्वी मातीचा ओलावा तपासा.</string>
+    <string name="tur">तूर</string>
+    <string name="unknown">अज्ञात</string>
+    <string name="uv_index">☀️ अतिनील निर्देशांक</string>
+    <string name="uv_moderate">मध्यम</string>
+    <string name="weather_high_low">कमाल: %1$s किमान: %2$s</string>
+    <string name="weather_my_location_cd">माझे स्थान</string>
+    <string name="weather_search_cd">स्थान शोधा</string>
+    <string name="weather_unavailable">हवामान तपशील उपलब्ध नाही</string>
+    <string name="welcome_user">स्वागत आहे, %1$s 👨‍🌾</string>
+    <string name="wheat">गहू</string>
+    <string name="wind">💨 वारा</string>
+    <string name="wind_format">%1$.1f किमी/तास</string>
+    <string name="wind_label">वारा</string>
+    <string name="wind_unit">किमी/तास</string>
+</resources>
